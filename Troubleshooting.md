@@ -86,3 +86,7 @@ You can try to extract the game files from the .pkg installer yourself using the
 If the problem is with the game installer from GOG, then the easiest way is to use the pkg2app utility, because it is open source, free and weighs a couple of megabytes.
 
 Just run the [pkg2app](https://github.com/SSzzPP/PlantsVSZombies/wiki/Pkg2app) application , configure the location where the files from the packages will be unpacked and drag the problematic .pkg file onto the [pkg2app](https://github.com/SSzzPP/PlantsVSZombies/wiki/Pkg2app) icon and wait for the files to be extracted.
+
+# Asking for help
+
+If nothing in this page helped you can ask for help on open an issue on github. Be patient as there are not many people active for support so replies may take up to a few days.
