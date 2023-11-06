@@ -26,5 +26,63 @@ Or first open the program by double-clicking, click “OK” in the warning that
 3. In the dialog box, click the "Open" button.
 
 The program is saved in the list of exclusions from security settings, and in the future it can be launched by double-clicking (or from Launchpad) like any registered program.
+
 This solution can be applied to the following error.
+
 If this does not help, check out the article about [disabling Gatekeeper](https://github.com/SSzzPP/PlantsVSZombies/wiki/DisablingGatekeeper) and performing “dequarantine”.
+
+## The program cannot be checked for malware.
+
+Due to the introduction of mandatory app notarization by Apple, macOS Catalina does not allow you to run an unverified app, even if it is signed by a registered developer. This results in the application being unable to launch.
+
+Solution:
+1. From the System Preferences menu, click Security & Privacy and select General.
+2. Click "Confirm Login" to launch the blocked program.
+3. In the dialog box, click "Open".
+
+The program is saved in the list of exclusions from security settings, and in the future it can be launched by double-clicking (or from Launchpad) like any registered program.
+
+This solution can be applied to the previous error.
+
+If this does not help, check out the article about [disabling Gatekeeper](https://github.com/SSzzPP/PlantsVSZombies/wiki/DisablingGatekeeper) and performing “dequarantine”.
+
+## The program is damaged
+
+If macOS detects a problem with a program—such as malicious content or modifications made after a scan—you'll be notified when you try to open the program and asked to move it to the Trash.
+
+As a rule, wares - hacked applications - fall into this category. You can't run these apps without bypassing Quarantine or disabling Gatekeeper, which ensures only trusted software runs on your Mac.
+
+Unfortunately, despite its simplicity, the instructions are so voluminous that a separate article had to be dedicated to it, which is available [at this link](https://github.com/SSzzPP/PlantsVSZombies/wiki/DisablingGatekeeper)
+
+## Unexpected termination of the program. 
+
+If you run an application that does not have (or has a revoked) developer certificate, the system will report that the application terminated unexpectedly and automatically send a report to Apple.
+
+To launch, you will need [to sign the application yourself.](https://github.com/SSzzPP/PlantsVSZombies/wiki/Signature)
+
+## Error installing Adobe applications.
+
+This error occurs when installing Creative Cloud applications that use local installation packages.
+
+This method does not work on Macs with Apple Silicon processors for Adobe 2021 builds from TNT Team.
+
+Solution:
+1. Right-click on the Install file and select "Show package contents" from the context menu.
+2. Follow: Contents > MacOS, Run the Unix executable called Install.
+3. This will open a terminal and launch the installation program. Enter the administrator password to allow installation.
+
+You can install in trial mode, use a serial number, or confirm your Creative Cloud subscription.
+
+## Error installing .pkg packages
+
+Installation failed. The installer encountered an error that caused the installation to fail. Contact the software manufacturer for assistance.
+
+This error most often occurs when installing games downloaded from GOG in the form of packages and most often when installing very large games. It usually occurs at the last stage of installation and is due to the fact that the postinstall script embedded in the installer has incorrect permissions.
+
+Solution:
+
+You can try to extract the game files from the .pkg installer yourself using the standard pkgutil utility or some archivers. Or you can do this using special programs designed to extract files from such packages, for example pkg2app or Pacifist.
+
+If the problem is with the game installer from GOG, then the easiest way is to use the pkg2app utility, because it is open source, free and weighs a couple of megabytes.
+
+Just run the [pkg2app](https://github.com/SSzzPP/PlantsVSZombies/wiki/Pkg2app) application , configure the location where the files from the packages will be unpacked and drag the problematic .pkg file onto the [pkg2app](https://github.com/SSzzPP/PlantsVSZombies/wiki/Pkg2app) icon and wait for the files to be extracted.
