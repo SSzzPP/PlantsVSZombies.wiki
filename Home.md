@@ -1,4 +1,4 @@
-Welcome to the PlantsVSZombies wiki! here you can find the new SysDVR guide.
+Welcome to the PlantsVSZombies wiki! here you can find the new PlantsVSZombies guide.
 
 Note that this guide is only for Mac.
 
